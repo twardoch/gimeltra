@@ -17,13 +17,13 @@ is one abjad letter; each column is a script. `update.py` compiles the TSV into
 - Every other column holds that letter's form in that script, written as a
   cluster of `|`-separated codepoints with a few sigils:
 
-| Sigil | Meaning |
-|-------|---------|
+| Sigil    | Meaning                                                       |
+| -------- | ------------------------------------------------------------- |
 | *(bare)* | the letter, used both when converting to and from this script |
-| `>x` | `x` is written only when converting **into** this script |
-| `<x` | `x` is accepted only when converting **from** this script |
-| `~x` | `x` is the word-**final** form of the letter |
-| `a%b` | ligature: `a` is rewritten to `b` after conversion |
+| `>x`     | `x` is written only when converting **into** this script      |
+| `<x`     | `x` is accepted only when converting **from** this script     |
+| `~x`     | `x` is the word-**final** form of the letter                  |
+| `a%b`    | ligature: `a` is rewritten to `b` after conversion            |
 
 The special `<Latn` column feeds the *simplify* table, which folds rare Latin
 transcriptions onto a base letter so a missing target still resolves.
@@ -34,9 +34,9 @@ Each conversion runs three passes (see `gimeltra.py`):
 
 1. **Preprocess** — apply `ccmp` cluster rewrites, NFD-decompose, then drop every
    combining mark. This is the abjad reduction.
-2. **Convert** — map each character source → target, pivoting through Latin when
+1. **Convert** — map each character source → target, pivoting through Latin when
    no direct rule exists.
-3. **Postprocess** — apply `fina` word-final forms and `liga` ligatures in the
+1. **Postprocess** — apply `fina` word-final forms and `liga` ligatures in the
    target script.
 
 ## Regenerating the data

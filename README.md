@@ -54,10 +54,10 @@ Every conversion runs three passes:
 1. **Preprocess** — decompose the input and strip all combining marks. Vowel
    points and diacritics are discarded here; this is what makes the transform
    abjad-only.
-2. **Convert** — map each character source → target. When a script pair has no
+1. **Convert** — map each character source → target. When a script pair has no
    direct rule, the character pivots through Latin: source → Latin → target.
    That is why any of the 24 scripts can reach any other.
-3. **Postprocess** — apply word-final letter forms and ligatures in the target
+1. **Postprocess** — apply word-final letter forms and ligatures in the target
    script.
 
 All rules live in one file, `gimeltra/gimeltra.tsv`, compiled to
@@ -80,15 +80,15 @@ Full table with ISO 15924 codes: [docs/scripts.md](docs/scripts.md).
 
 ## CLI reference
 
-| Option | Meaning |
-|--------|---------|
-| `-t, --text TEXT` | Text to transliterate |
-| `-i, --input FILE` | Read input from a file |
-| `-s, --script CODE` | Source script (ISO 15924); auto-detected if omitted |
-| `-o, --to-script CODE` | Target script; defaults to `Latn` |
-| `--stats` | List supported scripts |
-| `-v, --verbose` | `-v` progress, `-vv` debug |
-| `-V, --version` | Show version |
+| Option                 | Meaning                                             |
+| ---------------------- | --------------------------------------------------- |
+| `-t, --text TEXT`      | Text to transliterate                               |
+| `-i, --input FILE`     | Read input from a file                              |
+| `-s, --script CODE`    | Source script (ISO 15924); auto-detected if omitted |
+| `-o, --to-script CODE` | Target script; defaults to `Latn`                   |
+| `--stats`              | List supported scripts                              |
+| `-v, --verbose`        | `-v` progress, `-vv` debug                          |
+| `-V, --version`        | Show version                                        |
 
 With no `-t` or `-i`, `gimeltrapy` reads from standard input.
 

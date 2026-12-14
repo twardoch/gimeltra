@@ -7,15 +7,15 @@ library and `gimeltrapy` CLI. Flat package layout, hatch + hatch-vcs build.
 
 ## Source files
 
-| File | Role |
-|------|------|
-| `gimeltra/__init__.py` | Public API (`tr`, `Transliterator`), version via `importlib.metadata` |
-| `gimeltra/gimeltra.py` | Engine: preprocess → convert → postprocess |
-| `gimeltra/__main__.py` | CLI (`gimeltrapy`); run with `python -m gimeltra` |
-| `gimeltra/update.py` | Dev tool: compiles `gimeltra.tsv` → `gimeltra_data.json` (needs `[update]` extra) |
-| `gimeltra/gimeltra.tsv` | Source of all rules — the file to edit |
-| `gimeltra/gimeltra_data.json` | Generated ruleset loaded at runtime |
-| `tests/test_gimeltra.py` | Pytest suite (conversions, round-trips, CLI, edges) |
+| File                          | Role                                                                              |
+| ----------------------------- | --------------------------------------------------------------------------------- |
+| `gimeltra/__init__.py`        | Public API (`tr`, `Transliterator`), version via `importlib.metadata`             |
+| `gimeltra/gimeltra.py`        | Engine: preprocess → convert → postprocess                                        |
+| `gimeltra/__main__.py`        | CLI (`gimeltrapy`); run with `python -m gimeltra`                                 |
+| `gimeltra/update.py`          | Dev tool: compiles `gimeltra.tsv` → `gimeltra_data.json` (needs `[update]` extra) |
+| `gimeltra/gimeltra.tsv`       | Source of all rules — the file to edit                                            |
+| `gimeltra/gimeltra_data.json` | Generated ruleset loaded at runtime                                               |
+| `tests/test_gimeltra.py`      | Pytest suite (conversions, round-trips, CLI, edges)                               |
 
 ## Architecture notes
 

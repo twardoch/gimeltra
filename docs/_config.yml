@@ -7,9 +7,7 @@ baseurl: /gimeltra
 color_scheme: light
 search_enabled: true
 heading_anchors: true
-
 aux_links:
   GitHub: https://github.com/twardoch/gimeltra
-
 kramdown:
   parse_block_html: true

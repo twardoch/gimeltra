@@ -1,14 +1,11 @@
 # this_file: .github/workflows/release.yml
 name: Release
-
 on:
   push:
     tags: ["v*"]
-
 permissions:
   contents: write
-  id-token: write  # trusted publishing to PyPI
-
+  id-token: write # trusted publishing to PyPI
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -25,7 +22,6 @@ jobs:
         with:
           name: dist
           path: dist/
-
   github-release:
     needs: build
     runs-on: ubuntu-latest
@@ -39,7 +35,6 @@ jobs:
         with:
           files: dist/*
           generate_release_notes: true
-
   pypi:
     needs: build
     runs-on: ubuntu-latest

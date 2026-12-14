@@ -13,33 +13,33 @@ combination works even when no one wrote a rule for it directly.
 Pass the ISO 15924 code to `-s` / `--script` (source) and `-o` / `--to-script`
 (target).
 
-| Code | Script |
-|------|--------|
+| Code   | Script                       |
+| ------ | ---------------------------- |
 | `Latn` | Latin (pivot / romanization) |
-| `Arab` | Arabic |
-| `Armi` | Imperial Aramaic |
-| `Brah` | Brahmi |
-| `Chrs` | Chorasmian |
-| `Egyp` | Egyptian Hieroglyphs |
-| `Elym` | Elymaic |
-| `Ethi` | Ethiopic |
-| `Grek` | Greek |
-| `Hatr` | Hatran |
-| `Hebr` | Hebrew |
-| `Mani` | Manichaean |
-| `Narb` | Old North Arabian |
-| `Nbat` | Nabataean |
-| `Palm` | Palmyrene |
-| `Phli` | Inscriptional Pahlavi |
-| `Phlp` | Psalter Pahlavi |
-| `Phnx` | Phoenician |
-| `Prti` | Inscriptional Parthian |
-| `Samr` | Samaritan |
-| `Sarb` | Old South Arabian |
-| `Sogd` | Sogdian |
-| `Sogo` | Old Sogdian |
-| `Syrc` | Syriac |
-| `Ugar` | Ugaritic |
+| `Arab` | Arabic                       |
+| `Armi` | Imperial Aramaic             |
+| `Brah` | Brahmi                       |
+| `Chrs` | Chorasmian                   |
+| `Egyp` | Egyptian Hieroglyphs         |
+| `Elym` | Elymaic                      |
+| `Ethi` | Ethiopic                     |
+| `Grek` | Greek                        |
+| `Hatr` | Hatran                       |
+| `Hebr` | Hebrew                       |
+| `Mani` | Manichaean                   |
+| `Narb` | Old North Arabian            |
+| `Nbat` | Nabataean                    |
+| `Palm` | Palmyrene                    |
+| `Phli` | Inscriptional Pahlavi        |
+| `Phlp` | Psalter Pahlavi              |
+| `Phnx` | Phoenician                   |
+| `Prti` | Inscriptional Parthian       |
+| `Samr` | Samaritan                    |
+| `Sarb` | Old South Arabian            |
+| `Sogd` | Sogdian                      |
+| `Sogo` | Old Sogdian                  |
+| `Syrc` | Syriac                       |
+| `Ugar` | Ugaritic                     |
 
 Run `gimeltrapy --stats` to print the live list from the installed ruleset.
 

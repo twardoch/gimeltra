@@ -5,6 +5,7 @@
 ## Unreleased — Modernization (2026-07-05)
 
 ### Build & packaging
+
 - Migrated from `setup.py` to `pyproject.toml` with Hatchling + `hatch-vcs`
   (version now derived from git tags). Removed `setup.py`, `requirements.txt`,
   `MANIFEST.in`.
@@ -18,6 +19,7 @@
   spreadsheet.
 
 ### Code
+
 - Added type hints across `gimeltra.py`, `__main__.py`, and the public API.
 - Added explanatory comments for the abjad reduction and the Latin-pivot
   conversion, plus the `ccmp`/`fina`/`liga`/`simp` rule passes.
@@ -28,6 +30,7 @@
   string.
 
 ### Tests & CI
+
 - Added `tests/test_gimeltra.py`: known conversions, Latin-pivot round-trips,
   auto-detection, vowel-drop, empty input, and CLI smoke tests (17 tests).
 - Added GitHub Actions `ci.yml` (ruff + mypy + pytest on Python 3.9–3.13) and
@@ -35,6 +38,7 @@
 - Configured ruff and mypy in `pyproject.toml`; both pass clean.
 
 ### Docs
+
 - Rewrote `README.md` (trimmed, Quick Start first) and added a Just-the-Docs
   Jekyll site under `docs/` (home, supported-scripts table, TSV rule format).
 - Added `CLAUDE.md` with source-file map and architecture notes.
@@ -43,6 +47,7 @@
 ## Version 1.0.0 (2021-08-11)
 
 ### Initial release
+
 - Support for 24 writing systems (mostly Semitic scripts).
 - CLI with input/output script options; Python API.
 - Simplified abjad-only, non-standard romanization.

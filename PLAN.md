@@ -12,6 +12,7 @@ See `CHANGELOG.md` for the itemized list and `TODO.md` for remaining ideas.
 ## Future direction
 
 ### Packaging
+
 - Adopt the `src/gimeltra/` layout used by the portfolio's golden Python
   template, without breaking the bundled data files or the `gimeltrapy` entry
   point.
@@ -19,12 +20,14 @@ See `CHANGELOG.md` for the itemized list and `TODO.md` for remaining ideas.
   configured.
 
 ### Correctness
+
 - Validate script codes at the CLI/API boundary and fail with a helpful message
   listing supported codes.
 - Extend test coverage with a corpus-driven pass across every script pair to
   catch silent rule regressions in the TSV.
 
 ### Data quality
+
 - Add integrity checks to `update.py` (duplicate/conflicting rules, unmapped
   letters) so a bad TSV edit fails loudly at generation time.
 - Document per-script coverage gaps for contributors.
